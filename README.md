@@ -2,9 +2,11 @@
 
 A single-file, offline-friendly study site for Microsoft exam **DP-800: SQL AI Developer Associate** (exam booked Dec 31, 2026). It rebuilds the official DP-800T00 course (3 learning paths, 11 modules) into 19 lessons, 6 interactive labs, 52 practice questions and a weighted 40-question mock exam, wrapped in a Dec 27–30 sprint plan.
 
+**Live site:** <https://dp-800-study-hub.vercel.app> · **Source:** <https://github.com/zaimfazal/dp-800-study-hub>
+
 ## Open it
 
-Double-click **`index.html`**. That is the whole app — CSS, JS and content are inlined, and it works from `file://` with no server, build step or internet connection. Any modern browser works (tested in Edge).
+Use the hosted link above, or double-click the local **`index.html`**. That one file is the whole app — CSS, JS and content are inlined, and it works from `file://` with no server, build step or internet connection. Any modern browser works (tested in Edge).
 
 Fonts load from Google Fonts when online and fall back to system fonts offline.
 
