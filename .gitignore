@@ -1,0 +1,11 @@
+# local research notes (scraped Microsoft Learn text) — not published
+research/
+
+# test artifacts
+shot-*.png
+home-desktop.png
+cheat-print.pdf
+
+# tooling
+node_modules/
+.vercel
